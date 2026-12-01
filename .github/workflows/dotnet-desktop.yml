@@ -40,17 +40,13 @@ name: .NET Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   build:
     runs-on: windows-latest
-
-    strategy:
-      matrix:
-        configuration: [Debug, Release]
 
     steps:
       - name: Checkout
@@ -65,4 +61,7 @@ jobs:
         run: dotnet restore WildlifeSanctuary.csproj
 
       - name: Build
-        run: dotnet build WildlifeSanctuary.csproj --configuration ${{ matrix.configuration }} --no-restore
+        run: dotnet build WildlifeSanctuary.csproj --configuration Release --no-restore
+
+      - name: Test
+        run: dotnet test WildlifeSanctuary.csproj --configuration Release --no-build
