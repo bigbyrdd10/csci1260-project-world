@@ -1,0 +1,16 @@
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\WildlifeSanctuary.exe
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\WildlifeSanctuary.deps.json
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\WildlifeSanctuary.runtimeconfig.json
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\WildlifeSanctuary.dll
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\WildlifeSanctuary.pdb
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.AssemblyInfoInputs.cache
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.AssemblyInfo.cs
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.csproj.CoreCompileInputs.cache
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.dll
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\refint\WildlifeSanctuary.dll
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.pdb
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.genruntimeconfig.cache
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\ref\WildlifeSanctuary.dll
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\bin\Debug\net10.0\data.txt
+C:\Users\BYRDJ1\OneDrive - East Tennessee State University\CSCI1260\WildlifeSanctuary\obj\Debug\net10.0\WildlifeSanctuary.sourcelink.json
